@@ -1,0 +1,35 @@
+=================================================================
+ARABIC SARCASM DETECTION — FINAL EVALUATION REPORT
+=================================================================
+
+── DETECTION (Binary) ──────────────────────────────────
+               precision    recall  f1-score   support
+
+non-sarcastic     0.8435    0.8446    0.8441      1519
+    sarcastic     0.8584    0.8574    0.8579      1669
+
+     accuracy                         0.8513      3188
+    macro avg     0.8510    0.8510    0.8510      3188
+ weighted avg     0.8513    0.8513    0.8513      3188
+
+
+── SARCASM TYPE (sarcastic samples only) ───────────────
+                     precision    recall  f1-score   support
+
+  polarity_contrast     0.8910    0.8658    0.8782      1274
+       exaggeration     0.3860    0.3934    0.3897       211
+rhetorical_question     0.7127    0.8836    0.7890       146
+  ironic_comparison     0.5143    0.4737    0.4932        38
+
+           accuracy                         0.7987      1669
+          macro avg     0.6260    0.6541    0.6375      1669
+       weighted avg     0.8030    0.7987    0.7999      1669
+
+
+── SUMMARY METRICS ─────────────────────────────────────
+Detection Macro-F1 : 0.8510
+Type Macro-F1      : 0.6375
+Combined F1        : 0.7656
+Accuracy           : 0.8513
+AUC-ROC            : 0.9198
+=================================================================

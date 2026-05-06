@@ -1,0 +1,29 @@
+{
+  "TYPE_LABELS": [
+    "polarity_contrast",
+    "exaggeration",
+    "rhetorical_question",
+    "ironic_comparison"
+  ],
+  "TYPE2ID": {
+    "polarity_contrast": 0,
+    "exaggeration": 1,
+    "rhetorical_question": 2,
+    "ironic_comparison": 3
+  },
+  "ID2TYPE": {
+    "0": "polarity_contrast",
+    "1": "exaggeration",
+    "2": "rhetorical_question",
+    "3": "ironic_comparison"
+  },
+  "MODEL_NAME": "UBC-NLP/MARBERTv2",
+  "MAX_LEN": 128,
+  "DROPOUT": 0.3,
+  "best_val_combined_f1": 0.7434392131943796,
+  "test_det_f1": 0.8509963082165846,
+  "test_typ_f1": 0.6374993963744309,
+  "test_combined": 0.7655975434797231,
+  "test_accuracy": 0.8513174404015057,
+  "test_auc": 0.919775710976325
+}
