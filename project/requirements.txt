@@ -1,0 +1,9 @@
+# streamlit>=1.32
+# torch
+# transformers>=4.40
+# safetensors
+streamlit>=1.32.0
+torch>=2.0.0
+transformers>=4.38.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
